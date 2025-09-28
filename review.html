@@ -1,0 +1,1955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio - 2024-2025 Achievements</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cls-primary: #4361ee;
+            --cls-secondary: #3a0ca3;
+            --cls-accent: #4cc9f0;
+            --cls-light: #f8f9fa;
+            --cls-dark: #212529;
+            --cls-success: #2ecc71;
+            --cls-warning: #f39c12;
+            --cls-danger: #e74c3c;
+            --cls-info: #3498db;
+            --cls-gradient: linear-gradient(135deg, var(--cls-primary) 0%, var(--cls-secondary) 100%);
+            --cls-gradient-accent: linear-gradient(45deg, var(--cls-primary), var(--cls-accent));
+            --cls-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --cls-border-radius: 16px;
+            --cls-transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #f5f7ff 0%, #e6e9ff 100%);
+            color: var(--cls-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .cls-header {
+            background: var(--cls-gradient);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 3rem;
+            animation: cls-slideDown 0.8s ease-out;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .cls-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .cls-header-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cls-header h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .cls-header p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            font-weight: 300;
+            margin-bottom: 2rem;
+        }
+        .cls-header .sub-head{
+            font-size: 1.5rem;
+            opacity: 0.9;
+            font-weight: 900;
+            margin-bottom: 2rem;
+        }
+        .cls-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .cls-section {
+            margin-bottom: 5rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: cls-fadeInUp 0.8s ease-out forwards;
+        }
+
+        .cls-section:nth-child(1) { animation-delay: 0.2s; }
+        .cls-section:nth-child(2) { animation-delay: 0.4s; }
+        .cls-section:nth-child(3) { animation-delay: 0.6s; }
+        .cls-section:nth-child(4) { animation-delay: 0.8s; }
+        .cls-section:nth-child(5) { animation-delay: 1s; }
+
+        .cls-section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--cls-dark);
+            margin-bottom: 3rem;
+            text-align: center;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .cls-section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--cls-gradient-accent);
+            border-radius: 2px;
+        }
+
+        /* Monthly Carousel */
+        .cls-carousel-container {
+            position: relative;
+            margin-bottom: 3rem;
+        }
+
+        .cls-month-carousel {
+            display: flex;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            gap: 1rem;
+            padding: 1rem 0;
+            margin-bottom: 2rem;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        .cls-month-carousel::-webkit-scrollbar {
+            display: none;
+        }
+
+        .cls-month-btn {
+            flex: 0 0 auto;
+            padding: 1rem 2rem;
+            background: white;
+            border-radius: var(--cls-border-radius);
+            box-shadow: var(--cls-box-shadow);
+            cursor: pointer;
+            transition: var(--cls-transition);
+            font-weight: 600;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cls-month-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: 0.5s;
+        }
+
+        .cls-month-btn:hover::before {
+            left: 100%;
+        }
+
+        .cls-month-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .cls-month-btn.active {
+            background: var(--cls-gradient-accent);
+            color: white;
+            border-color: var(--cls-primary);
+        }
+
+        .cls-carousel-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            pointer-events: none;
+        }
+
+        .cls-carousel-btn {
+            pointer-events: all;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #ffe2ba;
+            margin-inline: -30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--cls-box-shadow);
+            cursor: pointer;
+            transition: var(--cls-transition);
+            border: none;
+            font-size: 1.5rem;
+            color: var(--cls-primary);
+            z-index: 10;
+        }
+
+        .cls-carousel-btn:hover {
+            background: var(--cls-gradient-accent);
+            color: white;
+            transform: scale(1.1);
+        }
+
+        /* Cards Grid */
+        .cls-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .cls-card {
+            background: white;
+            border-radius: var(--cls-border-radius);
+            padding: 2rem;
+            box-shadow: var(--cls-box-shadow);
+            transition: var(--cls-transition);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .cls-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .cls-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--cls-gradient-accent);
+        }
+
+        .cls-card h3 {
+            color: var(--cls-dark);
+            font-size: 1.4rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 600;
+        }
+
+        .cls-card p {
+            color: #6c757d;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .cls-ticket-id {
+            display: inline-block;
+            background: rgba(67, 97, 238, 0.1);
+            color: var(--cls-primary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .cls-doc-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: var(--cls-gradient-accent);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--cls-transition);
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+            position: relative;
+            overflow: hidden;
+            align-self: flex-start;
+        }
+
+        .cls-doc-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(67, 97, 238, 0.3);
+        }
+
+        /* Stats Cards */
+        .cls-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .cls-stats-card {
+            background: white;
+            border-radius: var(--cls-border-radius);
+            padding: 2rem;
+            box-shadow: var(--cls-box-shadow);
+            text-align: center;
+            transition: var(--cls-transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cls-stats-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--cls-gradient-accent);
+        }
+
+        .cls-stats-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .cls-stats-number {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1;
+            background: var(--cls-gradient-accent);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+   .cls-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .cls-stats-card {
+            background: white;
+            border-radius: var(--cls-border-radius);
+            padding: 2.5rem 2rem;
+            box-shadow: var(--cls-box-shadow);
+            text-align: center;
+            transition: var(--cls-transition);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 280px;
+        }
+
+        .cls-stats-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--cls-gradient-accent);
+        }
+
+        .cls-stats-card::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(67, 97, 238, 0.03), transparent);
+            transform: rotate(45deg);
+            transition: var(--cls-transition);
+            opacity: 0;
+        }
+
+        .cls-stats-card:hover::after {
+            opacity: 1;
+            animation: cls-shimmer 2s infinite;
+        }
+
+        .cls-stats-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .cls-stats-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cls-stats-card:nth-child(1) .cls-stats-icon {
+            background: linear-gradient(135deg, #4361ee, #3a0ca3);
+            color: white;
+            box-shadow: 0 10px 20px rgba(67, 97, 238, 0.3);
+        }
+
+        .cls-stats-card:nth-child(2) .cls-stats-icon {
+            background: linear-gradient(135deg, #f39c12, #e74c3c);
+            color: white;
+            box-shadow: 0 10px 20px rgba(243, 156, 18, 0.3);
+        }
+
+        .cls-stats-card:nth-child(3) .cls-stats-icon {
+            background: linear-gradient(135deg, #2ecc71, #3498db);
+            color: white;
+            box-shadow: 0 10px 20px rgba(46, 204, 113, 0.3);
+        }
+
+        .cls-stats-card:nth-child(4) .cls-stats-icon {
+            background: linear-gradient(135deg, #9b59b6, #e74c3c);
+            color: white;
+            box-shadow: 0 10px 20px rgba(155, 89, 182, 0.3);
+        }
+
+        .cls-stats-card:nth-child(5) .cls-stats-icon {
+            background: linear-gradient(135deg, #1abc9c, #16a085);
+            color: white;
+            box-shadow: 0 10px 20px rgba(26, 188, 156, 0.3);
+        }
+
+        .cls-stats-card:nth-child(6) .cls-stats-icon {
+            background: linear-gradient(135deg, #e67e22, #d35400);
+            color: white;
+            box-shadow: 0 10px 20px rgba(230, 126, 34, 0.3);
+        }
+        .cls-stats-number {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            line-height: 1;
+            background: var(--cls-gradient-accent);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cls-stats-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--cls-dark);
+            position: relative;
+            z-index: 2;
+        }
+
+        .cls-stats-description {
+            color: #6c757d;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cls-stats-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(67, 97, 238, 0.1);
+            color: var(--cls-primary);
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--cls-transition);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cls-stats-link:hover {
+            background: var(--cls-primary);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(67, 97, 238, 0.3);
+        }
+
+        /* Achievement badges */
+        .cls-achievement-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--cls-success);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            box-shadow: 0 3px 10px rgba(46, 204, 113, 0.3);
+            z-index: 3;
+        }
+
+        /* Animation for the shimmer effect */
+        @keyframes cls-shimmer {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .cls-stats-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .cls-stats-card {
+                padding: 2rem 1.5rem;
+                min-height: 250px;
+            }
+            
+            .cls-stats-number {
+                font-size: 2.5rem;
+            }
+            
+            .cls-stats-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+        }
+        /* Progress bars */
+        .cls-progress-container {
+            margin: 1.5rem 0;
+        }
+
+        .cls-progress-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+
+        .cls-progress-bar {
+            height: 8px;
+            background: #e9ecef;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .cls-progress-fill {
+            height: 100%;
+            background: var(--cls-gradient-accent);
+            border-radius: 4px;
+            width: 0;
+            animation: cls-progressFill 1.5s ease-out forwards;
+        }
+
+        /* Section Specific Styles */
+        .cls-core-dev .cls-card::before {
+            background: var(--cls-gradient);
+        }
+
+        .cls-live-issues .cls-card::before {
+            background: var(--cls-gradient-accent);
+        }
+
+        .cls-innovation .cls-card::before {
+            background: linear-gradient(45deg, var(--cls-success), var(--cls-info));
+        }
+
+        .cls-research .cls-card::before {
+            background: linear-gradient(45deg, var(--cls-warning), var(--cls-danger));
+        }
+
+        /* Interactive elements */
+        .cls-tech-tag {
+            display: inline-block;
+            background: rgba(67, 97, 238, 0.1);
+            color: var(--cls-primary);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+            transition: var(--cls-transition);
+        }
+
+        .cls-tech-tag:hover {
+            background: var(--cls-primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        .cls-footer {
+            background: var(--cls-dark);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin-top: 5rem;
+        }
+
+        .cls-footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cls-footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .cls-footer-link {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--cls-transition);
+        }
+
+        .cls-footer-link:hover {
+            color: white;
+        }
+
+        /* Animations */
+        @keyframes cls-slideDown {
+            from {
+                transform: translateY(-100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes cls-fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes cls-shimmer {
+            0% { transform: translateX(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) rotate(45deg); }
+        }
+
+        @keyframes cls-progressFill {
+            from { width: 0%; }
+        }
+
+        /* Hover effects for cards */
+        .cls-card-hover-effect {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--cls-gradient-accent);
+            opacity: 0;
+            transition: var(--cls-transition);
+            z-index: -1;
+        }
+
+        .cls-card:hover .cls-card-hover-effect {
+            opacity: 0.05;
+        }
+        
+        /* Carousel container for Research & Innovation sections */
+        .cls-carousel-section {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+
+        .cls-cards-carousel {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+            transition: var(--cls-transition);
+        }
+
+        .cls-carousel-nav-section {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .cls-carousel-btn-section {
+            pointer-events: all;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--cls-box-shadow);
+            cursor: pointer;
+            transition: var(--cls-transition);
+            border: none;
+            font-size: 1.2rem;
+            color: var(--cls-primary);
+            z-index: 10;
+        }
+
+        .cls-carousel-btn-section:hover:not(.disabled) {
+            background: var(--cls-gradient-accent);
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .cls-carousel-btn-section.disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+        }
+
+        /* Responsive adjustments for carousel */
+        @media (max-width: 992px) {
+            .cls-cards-carousel {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .cls-cards-carousel {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .cls-header h1 {
+                font-size: 2.75rem;
+            }
+
+            .cls-section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .cls-header {
+                padding: 4rem 1.5rem;
+            }
+
+            .cls-header h1 {
+                font-size: 2.25rem;
+            }
+
+            .cls-header p {
+                font-size: 1.1rem;
+            }
+
+            .cls-section-title {
+                font-size: 1.75rem;
+            }
+
+            .cls-cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cls-container {
+                padding: 0 1.5rem;
+            }
+
+            .cls-carousel-btn {
+                width: 40px;
+                height: 40px;
+                font-size: 1.25rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .cls-header {
+                padding: 3rem 1rem;
+            }
+
+            .cls-header h1 {
+                font-size: 2rem;
+            }
+
+            .cls-section-title {
+                font-size: 1.5rem;
+                margin-bottom: 2rem;
+            }
+
+            .cls-section-title::after {
+                bottom: -10px;
+            }
+
+            .cls-month-btn {
+                padding: 0.75rem 1.25rem;
+                font-size: 0.9rem;
+            }
+
+            .cls-stats-number {
+                font-size: 2.5rem;
+            }
+
+            .cls-footer-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+
+        /* Utility Classes */
+        .cls-mb-1 { margin-bottom: 1rem; }
+        .cls-mb-2 { margin-bottom: 2rem; }
+        .cls-mb-3 { margin-bottom: 3rem; }
+        .cls-mt-1 { margin-top: 1rem; }
+        .cls-mt-2 { margin-top: 2rem; }
+        .cls-mt-3 { margin-top: 3rem; }
+        .cls-text-center { text-align: center; }
+        .cls-text-muted { color: #6c757d; }
+    </style>
+</head>
+<body>
+    <header class="cls-header">
+        <div class="cls-header-content">
+            <h1>Jeeva’s 1st Year Appraisal Summary</h1>
+            <p class="sub-head">👑 Welcome to my honorable Manager and Team Leader 👑</p>
+            <p>2024-2025 Technical Achievements & Professional Growth 🚀 </p>
+        </div>
+    </header>
+
+    <main class="cls-container">
+
+                <!-- Key Achievements Section -->
+          <section class="cls-section">
+            <h2 class="cls-section-title"><i class="fas fa-trophy cls-mb-1"></i> Training Period Achievements</h2>
+            <div class="cls-stats-grid">
+                <div class="cls-stats-card">
+                    <div class="cls-achievement-badge">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="cls-stats-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="cls-stats-number">Web App</div>
+                    <h3 class="cls-stats-title">Template Project</h3>
+                    <p class="cls-stats-description">A responsive web application template showcasing modern UI/UX design principles and clean code structure.</p>
+                    <a href="https://jeevab-create.github.io/Web-app-webpage/" target="_blank" rel="noopener noreferrer" class="cls-stats-link">
+                        <i class="fas fa-external-link-alt"></i> View Project
+                    </a>
+                </div>
+
+                <div class="cls-stats-card">
+                    <div class="cls-achievement-badge">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="cls-stats-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <div class="cls-stats-number">Effect</div>
+                    <h3 class="cls-stats-title">Celebration Effect</h3>
+                    <p class="cls-stats-description">Interactive celebration animation with particles and visual effects to enhance user engagement.</p>
+                    <a href="https://jeevab-create.github.io/celebration-effect/" target="_blank" rel="noopener noreferrer" class="cls-stats-link">
+                        <i class="fas fa-external-link-alt"></i> View Effect
+                    </a>
+                </div>
+
+                <div class="cls-stats-card">
+                    <div class="cls-achievement-badge">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="cls-stats-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="cls-stats-number">SVG</div>
+                    <h3 class="cls-stats-title">Flight Animation</h3>
+                    <p class="cls-stats-description">Custom SVG flight animation demonstrating advanced CSS animations and vector graphics manipulation.</p>
+                    <a href="https://jeevab-create.github.io/Flight_animation/" target="_blank" rel="noopener noreferrer" class="cls-stats-link">
+                        <i class="fas fa-external-link-alt"></i> View Animation
+                    </a>
+                </div>
+
+                <div class="cls-stats-card">
+                    <div class="cls-achievement-badge">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="cls-stats-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="cls-stats-number">100%</div>
+                    <h3 class="cls-stats-title">CRUD operations based single page template</h3>
+                    <p class="cls-stats-description">Successfully completed project by own interst single page.</p>
+                    <a href="https://jeevab-create.github.io/single_page/" target="_blank" rel="noopener noreferrer" class="cls-stats-link">
+                        <i class="fas fa-external-link-alt"></i> View Details
+                    </a>
+                </div>
+
+                  <div class="cls-stats-card">
+                    <div class="cls-achievement-badge">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="cls-stats-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="cls-stats-number">Form App</div>
+                    <h3 class="cls-stats-title">Form Generate App</h3>
+                    <p class="cls-stats-description">Dynamic form generation application with validation and custom fields.</p>
+                    <a href="https://jeevab-create.github.io/form-generate-app/" target="_blank" rel="noopener noreferrer" class="cls-stats-link">
+                        <i class="fas fa-external-link-alt"></i> View App
+                    </a>
+                </div>
+
+                <div class="cls-stats-card">
+                    <div class="cls-achievement-badge">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="cls-stats-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div class="cls-stats-number">Bus App</div>
+                    <h3 class="cls-stats-title">Bus Booking App</h3>
+                    <p class="cls-stats-description">Complete bus booking system with seat selection and payment integration.</p>
+                    <a href="https://jeevab-create.github.io/Bus_agency/" target="_blank" rel="noopener noreferrer" class="cls-stats-link">
+                        <i class="fas fa-external-link-alt"></i> View App
+                    </a>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Research & Development Section -->
+        <section class="cls-section cls-research">
+            <h2 class="cls-section-title"><i class="fas fa-flask cls-mb-1"></i> Research & Development</h2>
+            <div class="cls-carousel-section">
+                <div class="cls-carousel-nav-section">
+                    <button class="cls-carousel-btn-section" id="researchPrevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="cls-carousel-btn-section" id="researchNextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="cls-cards-carousel" id="researchCards">
+                    <!-- Cards will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Innovation Initiatives Section -->
+        <section class="cls-section cls-innovation">
+            <h2 class="cls-section-title"><i class="fas fa-lightbulb cls-mb-1"></i> Innovation Initiatives (OWT)</h2>
+            <div class="cls-carousel-section">
+                <div class="cls-carousel-nav-section">
+                    <button class="cls-carousel-btn-section" id="innovationPrevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="cls-carousel-btn-section" id="innovationNextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="cls-cards-carousel" id="innovationCards">
+                    <!-- Cards will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Core Development Projects Section -->
+        <section class="cls-section cls-core-dev">
+            <h2 class="cls-section-title"><i class="fas fa-briefcase cls-mb-1"></i> Core Development Projects</h2>
+            
+            <div class="cls-carousel-container">
+                <div class="cls-month-carousel" id="coreDevCarousel">
+                    <!-- Months will be populated by JavaScript -->
+                </div>
+                
+                <div class="cls-carousel-nav">
+                    <button class="cls-carousel-btn" id="prevMonthBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="cls-carousel-btn" id="nextMonthBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="cls-cards-grid" id="coreDevCards">
+                <!-- Cards will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Live Issues Section -->
+        <section class="cls-section cls-live-issues">
+            <h2 class="cls-section-title"><i class="fas fa-bug cls-mb-1"></i> Live Issues Fixed</h2>
+            
+            <div class="cls-carousel-container">
+                <div class="cls-month-carousel" id="liveIssuesCarousel">
+                    <!-- Months will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="cls-cards-grid" id="liveIssuesCards">
+                <!-- Cards will be populated by JavaScript -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="cls-footer">
+        <div class="cls-footer-content">
+            <div class="cls-footer-links">
+                <a href="#" class="cls-footer-link">Manager : Jegan SP</a>
+                <a href="#" class="cls-footer-link">Team leader : Abarna karthika</a>
+                <a href="#" class="cls-footer-link">Team leader : Sundaram R</a>
+                <!-- <a href="#" class="cls-footer-link">About</a>
+                <a href="#" class="cls-footer-link">Contact</a> -->
+            </div>
+            <p>Thanks for your valuable time sir.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Data for all sections
+        const portfolioData = {
+            coreDevelopment: {
+                "dec2024": [
+                    {
+                        title: "Flight Booking Center terms and condition ",
+                        description: "Flight booking services for domestic and international routes while making terms and conditions , privacy policy html template",
+                        ticketId: "30832",
+                        docUrl: "https://docs.google.com/document/d/1p5OmKLrwhMQCL7mnqwr2i4XSmXimZHWNAp6r-ppyTyM/edit?usp=sharing",
+                        technologies: ["Figma", "Responsive Design", "Angular"]
+                    },
+                    {
+                        title: "CT admin tool",
+                        description: "Admin manage fare rule airline based fare family data filtered and show dyamically filtered data development",
+                        ticketId: "31080",
+                        docUrl: "https://docs.google.com/document/d/1W668JSXfyGbjWSUz-uCSJObQa6amNNuAPlCmN1Mli-8/edit?usp=sharing",
+                        technologies: ["Admin tool", "Development", "dynamic update shown list"]
+                    }
+                ],
+                "jan2025": [
+                    {
+                        title: "Admin tool Description feild added",
+                        description: "Manage commission hotel and flight filter in 'description' input added and request data send.",
+                        ticketId: "35837",
+                        docUrl: "https://docs.google.com/document/d/1seCdIRfmlwcU56QKnDTSgBWpeY5sQfUPsJlNhzTD5vI/edit?usp=sharing",
+                        technologies: ["Admin tool", "new feild added", "dropdown shown"]
+                    },
+                    {
+                        title: "Fare rule development",
+                        description: "CT - KTLO 1.2 - Hotel - Additional Property Rules(Delivery).In hotel booking fare rules and polichy added new guestProfile",
+                        ticketId: "35833",
+                        docUrl: "https://docs.google.com/document/d/14u7mPXJsnemDCoSPJrpuz5EgezMLdC30Qt-3T21b2MI/edit?usp=sharing",
+                        technologies: ["Fare rule", "Additional added", "Figma"]
+                    },
+                    {
+                        title: "CT Admin tool 'act as' new module development",
+                        description: "Operation user based figma design using act as module  new module and component creation  and view fullfilment in import pnr design created",
+                        ticketId: "36134",
+                        docUrl: "https://docs.google.com/document/d/1N74AMCbuobO7PXzR8bqc6EoGDqJR8BH87fHLU_EDYaQ/edit?usp=sharing",
+                        technologies: ["Module Creation", "Component Design", "Figma"]
+                    },
+                    {
+                        title: "CT-FE confirmation page widget development",
+                        description: "CT payment confirmation page widget and breadcrumb added and create loader for both of these.",
+                        ticketId: "32568",
+                        docUrl: "https://docs.google.com/document/d/1w5kpvs3gblen3EjG4hWggIW9JLvvTzuLIRW0cOfPPR8/edit?usp=sharing",
+                        technologies: ["Confirmation page", "Widget", "Loader"]
+                    }
+                ],
+                "feb2025": [
+                    {
+                        title: "CT-FE Gal + Amudeus Import PNR new sprint development",
+                        description: "CT-FE Gal + Amudeus toolaccess based header menu hiding and addons hiding for emulated operation user.",
+                        ticketId: "36134",
+                        docUrl: "https://docs.google.com/document/d/16cH4I3urLJPrAE5oiLXgEx8WUmdUeCaAC9eTL4gGsjQ/edit?usp=sharing",
+                        technologies: ["Access Control", "UI Optimization", "Amadeus"]
+                    },
+                    {
+                        title: "CT-Backend Manage Commission Hotel Filter and new fields development",
+                        description: "CT-Backend Manage commission hotel Filter in travel type and create manage commission in travel type,Star rating , price range ,Apply on ,supplier id and user id fields added and request and Remove location , property these fields",
+                        ticketId: "32568",
+                        docUrl: "https://docs.google.com/document/d/1u5JXbHMzrnx0zOqOHppP7M2WjeLQ90QUauK_XeDERwk/edit?usp=sharing",
+                        technologies: ["Backend", "Commission Management", "new inputs added"]
+                    },
+                    {
+                        title: "CT-Frontend and Backend Fare Rule",
+                        description: "CT-Frontend and Backend  fare rule (cancellation,penalties..) modal mini fare rule (cancellation,penalties..) added",
+                        ticketId: "32568",
+                        docUrl: "https://docs.google.com/document/d/1xmS0MSJo8qk-h0j-RZ1R38QLJhEVNvn7AP5ZopVVtSY/edit?usp=sharing",
+                        technologies: ["Frontend", "Backend", "Fare Rules"]
+                    },
+                    {
+                        title: "Wallet Multi Request Fix",
+                        description: "Wallet Multi request (common filter ,list and back to pages) these unwanted multi requests fixed",
+                        ticketId: "34872",
+                        docUrl: "https://docs.google.com/document/d/1sUJNeth3wrahW2YQ4MbNGXaG0or0HdiP05Sj8Wz7hOQ/edit?usp=sharing",
+                        technologies: ["Performance", "Bug Fix", "Optimization"]
+                    }
+                ],
+                "mar2025": [
+                    {
+                        title: "Amin tool Hotel Coupon Code",
+                        description: "IHotel manage coupon new module and components create and make a filter coponent for hotel coupon new development",
+                        ticketId: "39983",
+                        docUrl: "https://docs.google.com/document/d/1N6-oop8WxjKPXhRrxo-Jb1Dqp7ZzHZAA6Nmk8tE6Aww/edit?usp=sharing",
+                        technologies: ["Admin tool", "Hotel Booking coupon code", "full entire flow"]
+                    },
+                    {
+                        title: "Wallet KM Malta Airlines Invoice",
+                        description: "Implementation for Wallet KM Malta Airlines Invoice system email invoice template",
+                        ticketId: "38506",
+                        docUrl: "https://docs.google.com/document/d/1gKdkN2Ln30oYKX8SjPiKrzjTiZu01ij7AGqhQwwwliA/edit?usp=sharing",
+                        technologies: ["Wallet System", "Invoice template", "Figma"]
+                    },
+                    {
+                        title: "CT-BE View Booking Filter sprint development",
+                        description: "Gal + Amudeus Field (Booking Method) issue and view booking details when opuser is login then only change 'booked by' and 'canceled by' to 'request by' (41143)",
+                        ticketId: "41143",
+                        docUrl: "https://docs.google.com/document/d/1vX4Xj1TgZJRkhQbL9nvlL128HO8J_a5F6e-oqfXao2g/edit?usp=sharing",
+                        technologies: ["Backend", "Filtering", "View Booking"]
+                    },
+                ],
+                "apr2025": [
+                    {
+                        title: "CT-FE Multi-City Flow",
+                        description: "View itinerary page fare rule accordion dropdown and calculate fare amount and calculate penalty amount (31766)",
+                        ticketId: "31766",
+                        docUrl: "https://docs.google.com/document/d/1_UrtDADoLXETDKlKNw5kSqE2B7_O7Md9yjrsg8Y5Qy4/edit?usp=sharing",
+                        technologies: ["Multi-City", "Fare Calculation", "Accordion UI"]
+                    },
+                    // {
+                    //     title: "CT-BE Hotel View Booking",
+                    //     description: "Payment details in FOP during payment design",
+                    //     ticketId: "N/A",
+                    //     docUrl: "https://docs.google.com/document/d/example16",
+                    //     technologies: ["Backend", "Hotel Booking", "Payment Processing"]
+                    // },
+                    {
+                        title: "CT-BE Hotel Coupon Code Tooltip",
+                        description: "New structure (inclusion and exclusion) design and request (43330)",
+                        ticketId: "43330",
+                        docUrl: "https://docs.google.com/document/d/1z0W7XI9FmT_tiakaWWkr60eS8pIiXbigSENPgPx7xAo/edit?usp=sharing",
+                        technologies: ["Tooltip UI", "Coupon System", "Backend"]
+                    },
+                    {
+                        title: "CT-FE Hotel Itinerary Page",
+                        description: "Coupon code request and design (apply and clear) and validation flow added (43330)",
+                        ticketId: "43330",
+                        docUrl: "https://docs.google.com/document/d/1YL9SXZfDhZ7Un-8i9yr1NUvRNzHADietntxnSHFPRC0/edit?usp=sharing",
+                        technologies: ["Frontend", "Itinerary", "Coupon Validation"]
+                    },
+                    {
+                        title: "FBC Admin Tool and Frontend",
+                        description: "Header menu in user guide development user guide added (43334)",
+                        ticketId: "43334",
+                        docUrl: "https://docs.google.com/document/d/1XNhBwW3jIpgCw3Le-ym_UVdBfV5EUozXdg-T8erHt8Y/edit?usp=sharing",
+                        technologies: ["FBC Admin Tool", "Frontend", "User Guide"]
+                    },
+                    {
+                        title: "CT-FE Hotel List Service Provider",
+                        description: "Color change if Cleartrip then change orange color and hotel list count show (Amenities, icon alignment) (31766)",
+                        ticketId: "31766",
+                        docUrl: "https://docs.google.com/document/d/1FzJqDYyQdCWQBxBOIok4rUPwssK2Mqxx5pD_7azyMXQ/edit?usp=sharing",
+                        technologies: ["UI Design", "Service Providers", "color updated"]
+                    },
+                    {
+                        title: "CT-BE Manage Source",
+                        description: "Booking supplier field added based on source Supplier (31766)",
+                        ticketId: "31766",
+                        docUrl: "https://docs.google.com/document/d/1I2kom_A61wX2a_1x7KXTa-Y5YyDjiTEUb6CVQGvK1u8/edit?usp=sharing",
+                        technologies: ["Backend", "Supplier Management", "book supplier feild"]
+                    }
+                ],
+                "may2025": [
+                    {
+                        title: "CT-FE Transit Visa",
+                        description: "\"May be required\" development structure and design and icon added and click here URL link navigate to respected page and transit visa Responsive (45573)",
+                        ticketId: "45573",
+                        docUrl: "https://docs.google.com/document/d/1wr0Vl9O50w5Or81C1eWmJ3mtwUsCzf0eC28HHZwA2mg/edit?usp=sharing",
+                        technologies: ["Transit Visa", "Responsive Design", "url change"]
+                    },
+                    {
+                        title: "CT-BE View Booking Action",
+                        description: "Create Misc Invoice (44809)",
+                        ticketId: "44809",
+                        docUrl: "https://docs.google.com/document/d/1kMDuoan0RYUK4gd9KZiSGBt0O_hAQulZf95rjsmhXpA/edit?usp=sharing",
+                        technologies: ["Backend", "Create misc", "View Booking"]
+                    },
+                    {
+                        title: "CT Admin & Agency Flight Flow",
+                        description: "Fare rule static content please note : (46845)",
+                        ticketId: "46845",
+                        docUrl: "https://docs.google.com/document/d/1T2XG1c0t3_qGpFr8uIeuHhBbQVEMWhEL_XNUXM0lTQU/edit?usp=sharing",
+                        technologies: ["Admin Panel", "Flight Flow", "Static Content"]
+                    },
+                    {
+                        title: "CT Admin Hotel Coupon Code File Upload",
+                        description: "Design upload make in dropdown and Figma design and warning message alert in dropdown (47571)",
+                        ticketId: "47571",
+                        docUrl: "https://docs.google.com/document/d/1j_OzowRQcczHft4BodmNXVM3DNoatViL6J3tqAIKtqo/edit?usp=sharing",
+                        technologies: ["File Upload", "Dropdown UI", "Figma Design"]
+                    },
+                    {
+                        title: "CT-FE hotel funnel service new development",
+                        description: "CT-FE when select the T&C in hotel itinerary Term and condition checkbox will check then make user count increase in hotel funnel so new request created",
+                        ticketId: "31766",
+                        docUrl: "https://docs.google.com/document/d/1rBKr_D4SjG6ukjdTJdepCzZoi_q65UQmEo8_fU1rCgk/edit?usp=sharing",
+                        technologies: ["Frontend", "service call", "new request"]
+                    },
+                    {
+                        title: "CT-FE hotel single page and coupon flow",
+                        description: "CT-FE user coupon flow and single page optimization",
+                        ticketId: "31766",
+                        docUrl: "https://docs.google.com/document/d/1BstQDQ5Pj4-Wz8VI0-OqQ2vyQl19a1XCOgp0Woaaq-o/edit?usp=sharing",
+                        technologies: ["Frontend", "Coupon Management", "single page optimization"]
+                    }
+                ],
+                "jun2025": [
+                    {
+                        title: "BE Admin Tool in Failed Payment",
+                        description: "Implementation for failed payment handling list,filter full flow (47567)",
+                        ticketId: "47567",
+                        docUrl: "https://docs.google.com/document/d/1OKUpqUEChSg5O6MtjuLd259S5pWep_m_0yNxYBr7C1o/edit?usp=sharing",
+                        technologies: ["Admin Tool", "Failed payment new tab", "List and filter full flow"]
+                    },
+                    {
+                        title: "CT Admin Tool View Booking",
+                        description: "Cancellation tab in list structure change and show supplier name left color line separately without disturb other list data (46166)",
+                        ticketId: "46166",
+                        docUrl: "https://docs.google.com/document/d/1cxtsBLYaoufiDkEmDqXBCOVuzbejLGBAaI_hsd3Cx-k/edit?usp=sharing",
+                        technologies: ["Admin Tool", "View Booking", "UI Enhancement"]
+                    },
+                    {
+                        title: "CT-FE Multi City Flow",
+                        description: "Fare basis code info icon and new function for showing details in info tooltip and tooltip structure make and info added (31766)",
+                        ticketId: "31766",
+                        docUrl: "https://docs.google.com/document/d/1tqCifzD64mwBc7FcDNuOowD0cdx2uN1eEdPetGWJZfA/edit?usp=sharing",
+                        technologies: ["Multi-City", "Tooltip UI", "Fare Basis Code"]
+                    },
+                    {
+                        title: "CT Hotel Single Page Optimization",
+                        description: "Development and coupon code, funnel development (47571)",
+                        ticketId: "47571",
+                        docUrl: "https://docs.google.com/document/d/1BstQDQ5Pj4-Wz8VI0-OqQ2vyQl19a1XCOgp0Woaaq-o/edit?usp=sharing",
+                        technologies: ["Performance", "Coupon System", "Funnel Optimization"]
+                    },
+                ],
+                "jul2025": [
+                    {
+                        title: "B2C Pack Hotel Request Form",
+                        description: "Development of hotel request form for B2C Paack",
+                        ticketId: "55233",
+                        docUrl: "https://docs.google.com/document/d/1CFLu2pjzroLpHeS6n1Hxj9lvV2HEbeJVHNi9_8eJeZc/edit?usp=sharing",
+                        technologies: ["B2C", "Form Development", "Hotel Request"]
+                    },
+                    {
+                        title: "B2C Pack Filter New Design",
+                        description: "Development of new filter design for B2C Paack",
+                        ticketId: "55233",
+                        docUrl: "https://docs.google.com/document/d/1rWscdFlNmxP6O2lbvmxsYRfRdn44N4atEL8EuJiXW_s/edit?usp=sharing",
+                        technologies: ["Filter Design", "UI/UX", "B2C"]
+                    },
+                    // {
+                    //     title: "B2C Pack Itinerary Page",
+                    //     description: "New design development for itinerary page",
+                    //     ticketId: "55233",
+                    //     docUrl: "https://docs.google.com/document/d/example34",
+                    //     technologies: ["Itinerary", "UI Design", "B2C"]
+                    // },
+                    {
+                        title: "B2C Pack Common Footer",
+                        description: "New design with mobile responsive design",
+                        ticketId: "55233",
+                        docUrl: "https://docs.google.com/document/d/1eyZhEadkMvEDBkK7pkbUwJwNPiiXkmA8pkG_lmBtL6M/edit?usp=sharing",
+                        technologies: ["Footer Design", "Responsive", "B2C"]
+                    },
+                    {
+                        title: "B2C Pack Content travel highligts Sections",
+                        description: "Popular picks, Top Holiday Packages design development and entire JSON Today's Best Travel Deals, Explore stays design development and JSON",
+                        ticketId: "55233",
+                        docUrl: "https://docs.google.com/document/d/1HZ70cXaaYQ_aTqt--U0ndFHmlKaaH4CIxa6o_Rne4zI/edit?usp=sharing",
+                        technologies: ["Content Management", "JSON", "UI Development"]
+                    },
+                    {
+                        title: "B2B - Lite Pack Frontend Landing Page",
+                        description: "Request form in UI dropdown in recent search and popular cities shown new development",
+                        ticketId: "50586",
+                        docUrl: "https://docs.google.com/document/d/1mQQadZvUfe3_enXapNgRdm8NhUfov6aTC8eclsZLaQU/edit?usp=sharing",
+                        technologies: ["B2B", "Landing Page", "Dropdown UI"]
+                    },
+                    {
+                        title: "CT Admin Tool Coupon Code Cabin Class",
+                        description: "Multi select dropdown with 'all' new develop (52194)",
+                        ticketId: "52194",
+                        docUrl: "https://docs.google.com/document/d/1SKlblrmVDjd8Y201vGDWCNvwsDR3gBNuBr19dfoA9UM/edit?usp=sharing",
+                        technologies: ["Admin Tool", "Multi-select", "Coupon System"]
+                    },
+                    {
+                        title: "CT-FE Preview Popup Responsive",
+                        description: "Figma design new development and responsive popup open animation (31766)",
+                        ticketId: "31766",
+                        docUrl: "https://docs.google.com/document/d/example39",
+                        technologies: ["Popup UI", "Responsive Design", "Animation"]
+                    },
+                    {
+                        title: "Fare Summary Revamp",
+                        description: "Redesign and improvement of fare summary functionality",
+                        ticketId: "31766",
+                        docUrl: "https://docs.google.com/document/d/1rWseNd1f9uf7ODUGl_Th4_Ix0O4_YlRW6P5kNJc5YLk/edit?usp=sharing",
+                        technologies: ["UI Redesign", "Fare summary", "User Experience"]
+                    }
+                ]
+            },
+            liveIssues: {
+                 "jan2025": [
+                    {
+                        title: "Alert message issue (32039)",
+                        description: "CT-FE In the flow with more than 8 passengers, the error alert content is too long, causing the message to not display properly on the Add-ons page",
+                        ticketId: "32039",
+                        technologies: ["Alert message", "scroll added", "Optimization"]
+                    }
+                ],
+                // "jan2025": [
+                //     {
+                //         title: "FBC Server Manager Commission Priority Issue",
+                //         description: "Alert message optimization (25939)",
+                //         ticketId: "25939",
+                //         technologies: ["Commission Management", "Alert System", "Optimization"]
+                //     }
+                // ],
+                "feb2025": [
+                    {
+                        title: "Wallet Multi Request Fix",
+                        description: "Common filter, list and back to pages - unwanted multi requests fixed (34872)",
+                        ticketId: "34872",
+                        technologies: ["Performance", "Bug Fix", "Optimization"]
+                    },
+                    {
+                        title: "Request form logo issue Fix",
+                        description: "CT register form logo remove and if i click remove logo then multi request sending issue (32568)",
+                        ticketId: "32568",
+                        technologies: ["Performance", "Bug Fix", "Optimization"]
+                    },
+                ],
+                "mar2025": [
+                    {
+                        title: "CT-FE filter airline names are hiding",
+                        description: "CT-FE In Request form i click Direct flight and search flights then filter in airline names are hiding this live issue fix (32568)",
+                        ticketId: "32568",
+                        technologies: ["Bug Fix", "Form Optimization", "airline none issue"]
+                    }
+                ],
+                "apr2025": [
+                    {
+                        title: "CT-FE hotel itinerary page",
+                        description: "CT frontend Hotel passenger form value input issue firstname and lastname input value hiding issue fix",
+                        ticketId: "32568",
+                        technologies: ["Backend", "Filtering", "input issue"]
+                    }
+                ],
+                "may2025": [
+                    {
+                        title: "CT-FE hotel itinerary page",
+                        description: "hotel single page fare summary link i click it redirect to clear trip policy details page (31766)",
+                        ticketId: "31766",
+                        technologies: ["Fronend", "Hotel itinerary page", "xml error issue"]
+                    },
+                    {
+                        title: "CT-FE hotel itinerary page",
+                        description: "Flight itinerary page in traveler details have 2 fare rule issue fix (31766)",
+                        ticketId: "31766",
+                        technologies: ["Fronend", "Hotel itinerary page", "multi fare rule shown"]
+                    },
+                    {
+                        title: "CT-FE hotel itinerary page",
+                        description: "Flight itinerary page in checkbox overlaps with other elements on the screen when multi passenger booking (31766)",
+                        ticketId: "31766",
+                        technologies: ["Fronend", "Hotel itinerary page", "checkbox issue"]
+                    },
+                    {
+                        title: "CT-FE hotel itinerary page responsive issue",
+                        description: " CT-FE Flight info RBD class design updated and mobile responsive  structure issue (31766)",
+                        ticketId: "31766",
+                        technologies: ["Fronend", "Hotel itinerary page", "responsive rbd issue"]
+                    },
+
+                ],
+                "jun2025": [
+                    {
+                        title: "CT-BE manage supplier",
+                        description: "manage supplier multi hit in riya api issue (48389) ",
+                        ticketId: "48389",
+                        technologies: ["Backend", "manage supplier", "multi hit issue"]
+                    },
+                    {
+                        title: "CT-FE confirmation page",
+                        description: "confirmation page showing 2 warning icons when ticket cancelled (31766) ",
+                        ticketId: "31766",
+                        technologies: ["Frontend", "confirmation page", "showing 2 warning icons issue"]
+                    },
+                    {
+                        title: "CT-FE manage commission page",
+                        description: "manage commission multi hit issue and when filter reset issue (31766)",
+                        ticketId: "31766",
+                        technologies: ["Baxkend", "manage commission page", "multi hit issue"]
+                    }
+                ],
+                "jul2025": [
+                    {
+                        title: "CT-FE confirmation page",
+                        description: "Hotel markup popup when open it will hide issue (31766)",
+                        ticketId: "31766",
+                        technologies: ["Frontend", "Confirmation page", "markup issue"]
+                    },
+                    {
+                        title: "CT-BE reset password",
+                        description: "Admin reset password else part issue fix (52819)",
+                        ticketId: "31766",
+                        technologies: ["Bankend", "Hotel itinerary page", "markup issue"]
+                    },
+                    {
+                        title: "CT-FE hotel itinerary page",
+                        description: "Hotel markup if i update markup means did not  Amount updated live issue(31766)",
+                        ticketId: "31766",
+                        technologies: ["Frontend", "Hotel itinerary page", "markup issue"]
+                    },
+                ],
+            },
+            innovation: [
+                {
+                    title: "Widget Loader created",
+                    description: "Developed comprehensive widget loading system that improved perceived performance user usability.",
+                    progress: 100,
+                    technologies: ["out of working time", "Widget loader Development", "User Experience","December"]
+                },
+                {
+                    title: "Filter round trip loader created",
+                    description: "=> CT-FE in Filter round trip filter loader  which I work on during my free time outside office hours.         ",
+                    progress: 100,
+                    technologies: ["out of working time", "Filter round trip loader Development", "User Experience","January"]
+                },
+                {
+                    title: "Act as module created",
+                    description: "=> CT-BE act as module design development in pongal leave",
+                    progress: 100,
+                    technologies: ["out of working time", "Act as module Development", "User Experience","January"]
+                },
+                {
+                    title: "CheckValue() Common Function",
+                    description: "A common function checkValue() is used to find the difference between old and new values in an edit form, which I work on during my free time outside office hours.",
+                    progress: 100,
+                    technologies: ["out of working time", "New function", "User Experience","February"]
+                },
+                {
+                    title: "Header scroll based open and close",
+                    description: "CT-FE list page scroll then header hide when scroll up show header when scroll down again make hide.common js function, which I work on during my free time outside office hours.",
+                    progress: 100,
+                    technologies: ["out of working time", "Optimization", "User Experience","March"]
+                },
+                {
+                    title: "dropdown manger service (R&D)",
+                    description: "The one and only 'dropdown manger service' handling all type of multi select dropdown.",
+                    progress: 100,
+                    technologies: ["out of working time", "Research and development", "User Experience","April"]
+                },
+                {
+                    title: "Dot Loader Enhancement (R&D)",
+                    description: "Admin tool and Frontend autocomplete search 3 dot loader added for entier tool and common service and common style based .",
+                    progress: 100,
+                    technologies: ["out of working time", "Research and development", "User Experience","May"]
+                },
+                {
+                    title: "User Flow Optimization",
+                    description: "CT-FE flight Itinerary page in first name last name focus then border is hiding",
+                    progress: 100,
+                    technologies: ["out of working time", "Optimization", "User Experience","May"]
+                },
+                {
+                    title: "User Flow Optimization",
+                    description: "CT-FE alert modal responsive centerize , flight itinerary page info icon structure and see amedius footer full list make structure unity.",
+                    progress: 100,
+                    technologies: ["out of working time", "Optimization", "User Experience","June"]
+                },
+                {
+                    title: "Dynamic dropdown",
+                    description: " CT-FE frontend flow dynamic dropdown in frontend flow",
+                    progress: 100,
+                    technologies: ["out of working time", "Optimization", "User Experience","June"]
+                },
+                {
+                    title: "Auto complete search optimization",
+                    description: "CT-FE hotel if i copy paste in autocomplete search make send request and showing list.",
+                    progress: 100,
+                    technologies: ["out of working time", "Optimization", "User Experience","July"]
+                },
+                {
+                    title: "Cancellation summary optimization",
+                    description: "CT-FE cancellation summary mobile responsive and widget hide mobile.",
+                    progress: 100,
+                    technologies: ["out of working time", "Optimization", "User Experience","July"]
+                },
+            ],
+            research: [
+                {
+                    title: "Dropdown Manager Service",
+                    description: "Admin tool common multiselect dropdown service using json for single multiselect , select all with multiselect and search , select all with multiselect all handling a single dropdown service.",
+                    impact: "Best ui ,service handleing and Working in live.",
+                    docUrl: "https://docs.google.com/document/d/1KCxlev29eRe3-u5bBnfnxoyXhbsBoJ3JaKUMGgpVSe8/edit?usp=sharing",
+                    technologies: ["Common service", "Type Safety", "multiple purpose", "Performance"]
+                },
+                {
+                    title: "Dot Loader Innovation",
+                    description: "Admin tool and Frontend autocomplete search 3 dot loader added for entier tool and common service and common style based .",
+                    impact: "Common service handle , unique structure implementation",
+                    docUrl: "https://docs.google.com/document/d/1qK9xAmjeYZVLERUYei_HqWLguSxRwl3Uxg3UuJ_Hi8g/edit?usp=sharing",
+                    technologies: ["Simple structure", "Best UI", "common function", "UI Consistency"]
+                },
+                {
+                    title: "Dynamic Action Arrow System",
+                    description: "Auto-adjusting dropdown arrows top and bottom based on viewport space in Admin tool and Frontend dynamic dropdowns when focus arrow on action button.",
+                    impact: "Best user experience and server in working",
+                    docUrl: "https://docs.google.com/document/d/1uq0Q131UHdnriIcI3b6CwqV23vh-2TMkSyKKS-_NLqM/edit?usp=sharing",
+                    technologies: ["Simple structure", "Dropdown UI", "46703", "UX Improvement"]
+                },
+                {
+                    title: "UI Width Standardization",
+                    description: "Equalized dropdown and input field widths across entire application, optimizing usability and maintaining product standards.",
+                    impact: "Best user usability and UX Optimization",
+                    docUrl: "https://docs.google.com/document/d/1RP6Ut1zqe8lAvQGCFK5mLY9WBt6ek6-TQBT4Uv_CY9s/edit?usp=sharing",
+                    technologies: ["UI Standardization", "UX Optimization", "46703"]
+                },
+            ]
+        };
+
+        // Month names for display
+        const monthNames = {
+            "dec2024": "December 2024",
+            "jan2025": "January 2025",
+            "feb2025": "February 2025",
+            "mar2025": "March 2025",
+            "apr2025": "April 2025",
+            "may2025": "May 2025",
+            "jun2025": "June 2025",
+            "jul2025": "July 2025"
+        };
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeCoreDevelopment();
+            initializeLiveIssues();
+            initializeInnovation();
+            initializeResearch();
+            initializeCarousels(); 
+            setupCarouselNavigation();
+        });
+
+        // Initialize Core Development section
+        function initializeCoreDevelopment() {
+            const carousel = document.getElementById('coreDevCarousel');
+            const cardsContainer = document.getElementById('coreDevCards');
+            
+            // Create month buttons
+            for (const monthKey in portfolioData.coreDevelopment) {
+                const button = document.createElement('button');
+                button.className = 'cls-month-btn';
+                button.dataset.month = monthKey;
+                button.textContent = monthNames[monthKey];
+                button.addEventListener('click', () => showCoreDevMonth(monthKey));
+                carousel.appendChild(button);
+            }
+            
+            // Show January 2025 by default
+            showCoreDevMonth('jan2025');
+        }
+
+        // Show specific month in Core Development
+        function showCoreDevMonth(monthKey) {
+            // Update active button
+            document.querySelectorAll('#coreDevCarousel .cls-month-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.month === monthKey);
+            });
+            
+            // Clear existing cards
+            const cardsContainer = document.getElementById('coreDevCards');
+            cardsContainer.innerHTML = '';
+            
+            // Add new cards
+            portfolioData.coreDevelopment[monthKey].forEach(project => {
+                const card = document.createElement('div');
+                card.className = 'cls-card';
+                
+                let techTags = '';
+                if (project.technologies) {
+                    techTags = '<div class="cls-mb-2">' + 
+                        project.technologies.map(tech => 
+                            `<span class="cls-tech-tag">${tech}</span>`
+                        ).join('') + 
+                    '</div>';
+                }
+                
+                card.innerHTML = `
+                    <span class="cls-ticket-id">#${project.ticketId}</span>
+                    <h3>${project.title}</h3>
+                    <p>${project.description}</p>
+                    ${techTags}
+                    <div class="cls-card-hover-effect"></div>
+                    <button class="cls-doc-link" onclick="window.open('${project.docUrl}', '_blank')">
+                        <i class="fas fa-file-alt"></i> View Documentation
+                    </button>
+                `;
+                cardsContainer.appendChild(card);
+            });
+        }
+
+        // Initialize Live Issues section
+        function initializeLiveIssues() {
+            const carousel = document.getElementById('liveIssuesCarousel');
+            const cardsContainer = document.getElementById('liveIssuesCards');
+            
+            // Create month buttons
+            for (const monthKey in portfolioData.liveIssues) {
+                const button = document.createElement('button');
+                button.className = 'cls-month-btn';
+                button.dataset.month = monthKey;
+                button.textContent = monthNames[monthKey];
+                button.addEventListener('click', () => showLiveIssuesMonth(monthKey));
+                carousel.appendChild(button);
+            }
+            
+            // Show first month by default
+            const firstMonth = Object.keys(portfolioData.liveIssues)[0];
+            if (firstMonth) showLiveIssuesMonth(firstMonth);
+        }
+
+        // Show specific month in Live Issues
+        function showLiveIssuesMonth(monthKey) {
+            // Update active button
+            document.querySelectorAll('#liveIssuesCarousel .cls-month-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.month === monthKey);
+            });
+            
+            // Clear existing cards
+            const cardsContainer = document.getElementById('liveIssuesCards');
+            cardsContainer.innerHTML = '';
+            
+            // Add new cards
+            portfolioData.liveIssues[monthKey].forEach(issue => {
+                const card = document.createElement('div');
+                card.className = 'cls-card';
+                
+                let techTags = '';
+                if (issue.technologies) {
+                    techTags = '<div class="cls-mb-2">' + 
+                        issue.technologies.map(tech => 
+                            `<span class="cls-tech-tag">${tech}</span>`
+                        ).join('') + 
+                    '</div>';
+                }
+                
+                card.innerHTML = `
+                    <span class="cls-ticket-id">#${issue.ticketId}</span>
+                    <h3>${issue.title}</h3>
+                    <p>${issue.description}</p>
+                    ${techTags}
+                    <div class="cls-card-hover-effect"></div>
+                `;
+                cardsContainer.appendChild(card);
+            });
+        }
+
+        // Initialize Innovation Initiatives section
+        function initializeInnovation() {
+            const container = document.getElementById('innovationCards');
+            
+            portfolioData.innovation.forEach(initiative => {
+                const card = document.createElement('div');
+                card.className = 'cls-card';
+                
+                let techTags = '';
+                if (initiative.technologies) {
+                    techTags = '<div class="cls-mb-2">' + 
+                        initiative.technologies.map(tech => 
+                            `<span class="cls-tech-tag">${tech}</span>`
+                        ).join('') + 
+                    '</div>';
+                }
+                
+                card.innerHTML = `
+                    <h3>${initiative.title}</h3>
+                    <p>${initiative.description}</p>
+                    ${techTags}
+                    <div class="cls-progress-container">
+                        <div class="cls-progress-label">
+                            <span>Implementation Progress</span>
+                            <span>${initiative.progress}%</span>
+                        </div>
+                        <div class="cls-progress-bar">
+                            <div class="cls-progress-fill" style="width: ${initiative.progress}%;"></div>
+                        </div>
+                    </div>
+                    <div class="cls-card-hover-effect"></div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // Initialize Research & Development section
+        function initializeResearch() {
+            const container = document.getElementById('researchCards');
+            
+            portfolioData.research.forEach(research => {
+                const card = document.createElement('div');
+                card.className = 'cls-card';
+                
+                let techTags = '';
+                if (research.technologies) {
+                    techTags = '<div class="cls-mb-2">' + 
+                        research.technologies.map(tech => 
+                            `<span class="cls-tech-tag">${tech}</span>`
+                        ).join('') + 
+                    '</div>';
+                }
+                
+                card.innerHTML = `
+                    <h3>${research.title}</h3>
+                    <p>${research.description}</p>
+                    ${techTags}
+                    <p><strong>Impact:</strong> ${research.impact}</p>
+                    <div class="cls-card-hover-effect"></div>
+                    <button class="cls-doc-link" onclick="window.open('${research.docUrl}', '_blank')">
+                        <i class="fas fa-book-open"></i> Research Documentation
+                    </button>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // Setup carousel navigation
+        function setupCarouselNavigation() {
+            const coreCarousel = document.getElementById('coreDevCarousel');
+            const prevBtn = document.getElementById('prevMonthBtn');
+            const nextBtn = document.getElementById('nextMonthBtn');
+            
+            prevBtn.addEventListener('click', () => {
+                coreCarousel.scrollBy({ left: -200, behavior: 'smooth' });
+            });
+            
+            nextBtn.addEventListener('click', () => {
+                coreCarousel.scrollBy({ left: 200, behavior: 'smooth' });
+            });
+        }
+
+        // Carousel state management
+        const carouselState = {
+            research: {
+                currentIndex: 0,
+                totalItems: 0
+            },
+            innovation: {
+                currentIndex: 0,
+                totalItems: 0
+            }
+        };
+
+        // Initialize carousels for Research & Innovation sections
+        function initializeCarousels() {
+            initializeResearchCarousel();
+            initializeInnovationCarousel();
+        }
+
+        // Initialize Research Carousel
+        function initializeResearchCarousel() {
+            const container = document.getElementById('researchCards');
+            carouselState.research.totalItems = portfolioData.research.length;
+            
+            // Show initial 3 cards
+            updateResearchCarousel();
+            
+            // Add event listeners for navigation
+            document.getElementById('researchPrevBtn').addEventListener('click', () => {
+                if (carouselState.research.currentIndex > 0) {
+                    carouselState.research.currentIndex--;
+                    updateResearchCarousel();
+                }
+            });
+            
+            document.getElementById('researchNextBtn').addEventListener('click', () => {
+                if (carouselState.research.currentIndex < carouselState.research.totalItems - 3) {
+                    carouselState.research.currentIndex++;
+                    updateResearchCarousel();
+                }
+            });
+        }
+
+        // Update Research Carousel display
+        function updateResearchCarousel() {
+            const container = document.getElementById('researchCards');
+            const prevBtn = document.getElementById('researchPrevBtn');
+            const nextBtn = document.getElementById('researchNextBtn');
+            
+            // Clear existing cards
+            container.innerHTML = '';
+            
+            // Get current cards to display
+            const startIndex = carouselState.research.currentIndex;
+            const endIndex = Math.min(startIndex + 3, carouselState.research.totalItems);
+            
+            // Add visible cards
+            for (let i = startIndex; i < endIndex; i++) {
+                const research = portfolioData.research[i];
+                const card = document.createElement('div');
+                card.className = 'cls-card';
+                
+                let techTags = '';
+                if (research.technologies) {
+                    techTags = '<div class="cls-mb-2">' + 
+                        research.technologies.map(tech => 
+                            `<span class="cls-tech-tag">${tech}</span>`
+                        ).join('') + 
+                    '</div>';
+                }
+                
+                card.innerHTML = `
+                    <h3>${research.title}</h3>
+                    <p>${research.description}</p>
+                    ${techTags}
+                    <p><strong>Impact:</strong> ${research.impact}</p>
+                    <div class="cls-card-hover-effect"></div>
+                    <button class="cls-doc-link" onclick="window.open('${research.docUrl}', '_blank')">
+                        <i class="fas fa-book-open"></i> Research Documentation
+                    </button>
+                `;
+                container.appendChild(card);
+            }
+            
+            // Update button states
+            prevBtn.classList.toggle('disabled', carouselState.research.currentIndex === 0);
+            nextBtn.classList.toggle('disabled', carouselState.research.currentIndex >= carouselState.research.totalItems - 3);
+        }
+
+        // Initialize Innovation Carousel
+        function initializeInnovationCarousel() {
+            const container = document.getElementById('innovationCards');
+            carouselState.innovation.totalItems = portfolioData.innovation.length;
+            
+            // Show initial 3 cards
+            updateInnovationCarousel();
+            
+            // Add event listeners for navigation
+            document.getElementById('innovationPrevBtn').addEventListener('click', () => {
+                if (carouselState.innovation.currentIndex > 0) {
+                    carouselState.innovation.currentIndex--;
+                    updateInnovationCarousel();
+                }
+            });
+            
+            document.getElementById('innovationNextBtn').addEventListener('click', () => {
+                if (carouselState.innovation.currentIndex < carouselState.innovation.totalItems - 3) {
+                    carouselState.innovation.currentIndex++;
+                    updateInnovationCarousel();
+                }
+            });
+        }
+
+        // Update Innovation Carousel display
+        function updateInnovationCarousel() {
+            const container = document.getElementById('innovationCards');
+            const prevBtn = document.getElementById('innovationPrevBtn');
+            const nextBtn = document.getElementById('innovationNextBtn');
+            
+            // Clear existing cards
+            container.innerHTML = '';
+            
+            // Get current cards to display
+            const startIndex = carouselState.innovation.currentIndex;
+            const endIndex = Math.min(startIndex + 3, carouselState.innovation.totalItems);
+            
+            // Add visible cards
+            for (let i = startIndex; i < endIndex; i++) {
+                const initiative = portfolioData.innovation[i];
+                const card = document.createElement('div');
+                card.className = 'cls-card';
+                
+                let techTags = '';
+                if (initiative.technologies) {
+                    techTags = '<div class="cls-mb-2">' + 
+                        initiative.technologies.map(tech => 
+                            `<span class="cls-tech-tag">${tech}</span>`
+                        ).join('') + 
+                    '</div>';
+                }
+                
+                card.innerHTML = `
+                    <h3>${initiative.title}</h3>
+                    <p>${initiative.description}</p>
+                    ${techTags}
+                    <div class="cls-progress-container">
+                        <div class="cls-progress-label">
+                            <span>Implementation Progress</span>
+                            <span>${initiative.progress}%</span>
+                        </div>
+                        <div class="cls-progress-bar">
+                            <div class="cls-progress-fill" style="width: ${initiative.progress}%;"></div>
+                        </div>
+                    </div>
+                    <div class="cls-card-hover-effect"></div>
+                `;
+                container.appendChild(card);
+            }
+            
+            // Update button states
+            prevBtn.classList.toggle('disabled', carouselState.innovation.currentIndex === 0);
+            nextBtn.classList.toggle('disabled', carouselState.innovation.currentIndex >= carouselState.innovation.totalItems - 3);
+        }
+    </script>
+</body>
+</html>
