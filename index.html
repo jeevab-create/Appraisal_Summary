@@ -39,19 +39,77 @@
             overflow-x: hidden;
         }
 
-        .cls-header {
-            background: var(--cls-gradient);
-            color: white;
-            padding: 6rem 2rem;
-            text-align: center;
+   .cls-header {
             position: relative;
+            height: 60vh;
             overflow: hidden;
             margin-bottom: 3rem;
-            animation: cls-slideDown 0.8s ease-out;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
         }
 
-        .cls-header::before {
+        .cls-header-slides {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+
+        .cls-header-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            padding: 2rem;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .cls-header-slide.active {
+            opacity: 1;
+            z-index: 1;
+        }
+
+        .cls-header-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            animation: cls-fadeInUp 1s ease-out;
+        }
+
+        .cls-header h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .cls-header p {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            font-weight: 300;
+            margin-bottom: 2rem;
+        }
+
+        .cls-header .sub-head {
+            font-size: 1.8rem;
+            opacity: 0.9;
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+
+        /* Slide 1 - Gradient Background */
+        .cls-slide-1 {
+            background: var(--cls-gradient);
+            color: white;
+        }
+
+        .cls-slide-1::before {
             content: '';
             position: absolute;
             top: 0;
@@ -61,32 +119,200 @@
             background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
         }
 
-        .cls-header-content {
+        /* Slide 2 - Image Background */
+        .cls-slide-2 {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .cls-slide-2 .cls-header-content {
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Slide 3 - Colorful Gradient */
+        .cls-slide-3 {
+            background: linear-gradient(135deg, #f72585 0%, #7209b7 25%, #3a0ca3 50%, #4361ee 75%, #4cc9f0 100%);
+            color: white;
             position: relative;
-            z-index: 2;
-            max-width: 800px;
-            margin: 0 auto;
+            overflow: hidden;
         }
 
-        .cls-header h1 {
-            font-size: 3.5rem;
+        .cls-slide-3::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+            animation: cls-pulse 8s infinite alternate;
+        }
+
+        .cls-slide-3 .cls-highlights {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .cls-highlight-item {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: var(--cls-border-radius);
+            padding: 1.5rem;
+            text-align: center;
+            transition: var(--cls-transition);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .cls-highlight-item:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .cls-highlight-number {
+            font-size: 2.5rem;
             font-weight: 800;
-            margin-bottom: 1rem;
-            line-height: 1.2;
-            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            margin-bottom: 0.5rem;
         }
 
-        .cls-header p {
-            font-size: 1.25rem;
-            opacity: 0.9;
-            font-weight: 300;
-            margin-bottom: 2rem;
+        .cls-highlight-text {
+            font-size: 1rem;
+            font-weight: 500;
         }
-        .cls-header .sub-head{
+
+        /* Carousel Navigation */
+        .cls-carousel-nav {
+            position: absolute;
+            bottom: 30px;
+            left: 0;
+            width: 1%;
+            display: flex;
+            justify-content: center;
+            z-index: 10;
+        }
+
+        .cls-carousel-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            margin: 0 8px;
+            cursor: pointer;
+            transition: var(--cls-transition);
+        }
+
+        .cls-carousel-dot.active {
+            background: transparent;
+            transform: scale(1.2);
+        }
+
+        .cls-carousel-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--cls-transition);
+            z-index: 10;
+            border: none;
+            color: white;
             font-size: 1.5rem;
-            opacity: 0.9;
-            font-weight: 900;
-            margin-bottom: 2rem;
+        }
+
+        .cls-carousel-arrow:hover {
+            background: rgba(255, 255, 255, 0.4);
+        }
+
+        .cls-carousel-prev {
+            left: 30px;
+        }
+
+        .cls-carousel-next {
+            right: 30px;
+        }
+
+        /* Animations */
+        @keyframes cls-fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes cls-pulse {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .cls-header h1 {
+                font-size: 3rem;
+            }
+
+            .cls-header .sub-head {
+                font-size: 1.5rem;
+            }
+
+            .cls-slide-3 .cls-highlights {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .cls-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .cls-header p {
+                font-size: 1.2rem;
+            }
+
+            .cls-carousel-arrow {
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+
+            .cls-carousel-prev {
+                left: 15px;
+            }
+
+            .cls-carousel-next {
+                right: 15px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .cls-header h1 {
+                font-size: 2rem;
+            }
+
+            .cls-header .sub-head {
+                font-size: 1.2rem;
+            }
+
+            .cls-highlight-number {
+                font-size: 2rem;
+            }
         }
         .cls-container {
             max-width: 1200px;
@@ -95,7 +321,7 @@
         }
 
         .cls-section {
-            margin-bottom: 5rem;
+            margin-bottom: 2rem;
             opacity: 0;
             transform: translateY(30px);
             animation: cls-fadeInUp 0.8s ease-out forwards;
@@ -755,6 +981,298 @@
             opacity: 0.3;
             cursor: not-allowed;
         }
+        /* Achievement Highlights Section */
+        .cls-achievement-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .cls-highlight-card {
+            background: white;
+            border-radius: var(--cls-border-radius);
+            padding: 0.5rem 1rem;
+            box-shadow: var(--cls-box-shadow);
+            transition: var(--cls-transition);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            min-height: 320px;
+            border-top: 4px solid transparent;
+        }
+
+        .cls-highlight-card:nth-child(1) {
+            border-top-color: #4361ee;
+            background: linear-gradient(135deg, #ffffff 0%, #f0f4ff 100%);
+        }
+
+        .cls-highlight-card:nth-child(2) {
+            border-top-color: #f72585;
+            background: linear-gradient(135deg, #ffffff 0%, #fff0f5 100%);
+        }
+
+        .cls-highlight-card:nth-child(3) {
+            border-top-color: #4cc9f0;
+            background: linear-gradient(135deg, #ffffff 0%, #f0fdff 100%);
+        }
+
+        .cls-highlight-card:nth-child(4) {
+            border-top-color: #7209b7;
+            background: linear-gradient(135deg, #ffffff 0%, #f8f0ff 100%);
+        }
+
+        .cls-highlight-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.6s;
+        }
+
+        .cls-highlight-card:hover::before {
+            transform: translateX(100%);
+        }
+
+        .cls-highlight-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .cls-highlight-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .cls-highlight-card:nth-child(1) .cls-highlight-icon {
+            background: linear-gradient(135deg, #4361ee, #3a0ca3);
+            color: white;
+        }
+
+        .cls-highlight-card:nth-child(2) .cls-highlight-icon {
+            background: linear-gradient(135deg, #f72585, #b5179e);
+            color: white;
+        }
+
+        .cls-highlight-card:nth-child(3) .cls-highlight-icon {
+            background: linear-gradient(135deg, #4cc9f0, #4895ef);
+            color: white;
+        }
+
+        .cls-highlight-card:nth-child(4) .cls-highlight-icon {
+            background: linear-gradient(135deg, #7209b7, #560bad);
+            color: white;
+        }
+
+        .cls-highlight-content {
+            position: relative;
+            z-index: 2;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .cls-highlight-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            line-height: 1;
+            background: linear-gradient(135deg, #4361ee, #f72585);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .cls-highlight-card:nth-child(1) .cls-highlight-number {
+            background: linear-gradient(135deg, #4361ee, #3a0ca3);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .cls-highlight-card:nth-child(2) .cls-highlight-number {
+            background: linear-gradient(135deg, #f72585, #b5179e);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .cls-highlight-card:nth-child(3) .cls-highlight-number {
+            background: linear-gradient(135deg, #4cc9f0, #4895ef);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .cls-highlight-card:nth-child(4) .cls-highlight-number {
+            background: linear-gradient(135deg, #7209b7, #560bad);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .cls-highlight-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--cls-dark);
+        }
+
+        .cls-highlight-description {
+            color: #6c757d;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+        }
+
+        .cls-highlight-badge {
+            display: inline-block;
+            background: var(--cls-success);
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(46, 204, 113, 0.3);
+            position: relative;
+            z-index: 2;
+        }
+  .cls-video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--cls-transition);
+            border-radius: var(--cls-border-radius);
+        }
+        
+        .cls-video-overlay i {
+            font-size: 3rem;
+            color: white;
+        }
+          .cls-video-card {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        
+        .cls-video-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 1;
+            opacity: 0.7;
+            transition: opacity 0.3s ease;
+        }
+        
+        .cls-video-card:hover .cls-video-background {
+            opacity: 0.9;
+        }
+        
+        .cls-video-card-content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            height: 100%;
+            justify-content: center;
+        }
+        
+        .cls-video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 1;
+            transition: var(--cls-transition);
+            z-index: 3;
+        }
+        .cls-eighty{
+            height: 80%;
+        }
+        .cls-video-overlay i {
+            font-size: 3rem;
+            color: white;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+        
+        .cls-video-card:hover .cls-video-overlay {
+            background: rgba(0, 0, 0, 0.5);
+        }
+        
+        .cls-highlight-card:hover .cls-video-overlay {
+            opacity: 1;
+        }
+        
+        .cls-chess-image {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .cls-achievement-highlights {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .cls-achievement-highlights {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .cls-highlight-card {
+                padding: 2rem 1.5rem;
+                min-height: 280px;
+            }
+            
+            .cls-highlight-number {
+                font-size: 3rem;
+            }
+            
+            .cls-highlight-icon {
+                width: 70px;
+                height: 70px;
+                font-size: 1.8rem;
+            }
+        }
 
         /* Responsive adjustments for carousel */
         @media (max-width: 992px) {
@@ -857,15 +1375,150 @@
     </style>
 </head>
 <body>
-    <header class="cls-header">
-        <div class="cls-header-content">
-            <h1>Jeeva’s 1st Year Appraisal Summary</h1>
-            <p class="sub-head">👑 Welcome to my honorable Manager and Team Leader 👑</p>
-            <p>2024-2025 Technical Achievements & Professional Growth 🚀 </p>
+     <header class="cls-header">
+        <div class="cls-header-slides">
+            <!-- Slide 1: Original Content -->
+            <div class="cls-header-slide cls-slide-1 active">
+                <div class="cls-header-content">
+                    <h1>Jeeva's 1st Year Appraisal Summary</h1>
+                    <p class="sub-head">👑 Welcome to my honorable Manager and Team Leader 👑</p>
+                    <p>2024-2025 Technical Achievements & Professional Growth 🚀</p>
+                </div>
+            </div>
+
+            <!-- Slide 2: Image Background -->
+            <div class="cls-header-slide cls-slide-2">
+                <div class="cls-header-content">
+                    <h1>Delivered Innovative Solutions</h1>
+                    <p class="sub-head">🚀 Dedicated to Delivering Excellence in Every Phase of sprint Development</p>
+                    <p>30+ Sprint Developments • 4 R&D Projects • 10+ Innovative Initiatives</p>
+                </div>
+            </div>
+
+            <!-- Slide 3: Impressive Highlights -->
+             <div class="cls-header-slide cls-slide-3">
+                    <div class="cls-header-content">
+                        <h1>Must visit entire page</h1>
+                        <p class="sub-head">🚀 Thank you for support and guide</p>
+                        <p>Feel proud to an inifiti employee</p>
+                    </div>
+                </div>
+            </div>
+
+        <!-- Carousel Navigation -->
+        <button class="cls-carousel-arrow cls-carousel-prev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="cls-carousel-arrow cls-carousel-next">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <div class="cls-carousel-nav">
+            <div class="cls-carousel-dot active" data-slide="0"></div>
+            <div class="cls-carousel-dot" data-slide="1"></div>
+            <div class="cls-carousel-dot" data-slide="2"></div>
         </div>
     </header>
 
     <main class="cls-container">
+
+                <section class="cls-section">
+            <h2 class="cls-section-title"><i class="fas fa-medal cls-mb-1"></i>Overview</h2>
+            <div class="cls-achievement-highlights">
+                <!-- Existing cards -->
+                <div class="cls-highlight-card">
+                    <div class="cls-highlight-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <div class="cls-highlight-content">
+                        <div class="cls-highlight-number">4</div>
+                        <div class="cls-highlight-title">Research & Development</div>
+                        <div class="cls-highlight-description">Innovative solutions implemented and make optimized faster pack with best UI</div>
+                    </div>
+                    <div class="cls-highlight-badge">Completed</div>
+                </div>
+
+                <div class="cls-highlight-card">
+                    <div class="cls-highlight-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="cls-highlight-content">
+                        <div class="cls-highlight-number">30+</div>
+                        <div class="cls-highlight-title">Sprint Developments</div>
+                        <div class="cls-highlight-description">New features and enhancements delivered correct time</div>
+                    </div>
+                    <div class="cls-highlight-badge">Delivered</div>
+                </div>
+
+                <div class="cls-highlight-card">
+                    <div class="cls-highlight-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="cls-highlight-content">
+                        <div class="cls-highlight-number">2</div>
+                        <div class="cls-highlight-title">Knowledge Transfers</div>
+                        <div class="cls-highlight-description">Successfully Knowledge transfers team members with joyful</div>
+                    </div>
+                    <div class="cls-highlight-badge">Completed</div>
+                </div>
+
+                <div class="cls-highlight-card">
+                    <div class="cls-highlight-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="cls-highlight-content">
+                        <div class="cls-highlight-number">10+</div>
+                        <div class="cls-highlight-title">Innovative Initiatives</div>
+                        <div class="cls-highlight-description">Out-of-working-time innovations enhancing user experience</div>
+                    </div>
+                    <div class="cls-highlight-badge">Implemented</div>
+                </div>
+                
+                <!-- New Card 1: Chess Grand Master -->
+                <div class="cls-highlight-card cls-eighty">
+                    <div class="cls-highlight-icon">
+                        <i class="fas fa-chess-king"></i>
+                    </div>
+                    <div class="cls-highlight-content">
+                        <img src="https://images.unsplash.com/photo-1528819622765-d6bcf132f793?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                             alt="Chess Grand Master" class="cls-chess-image">
+                        <div class="cls-highlight-title">Chess Infi Grand Master</div>
+                        <div class="cls-highlight-description">Achieved Chess Grand Master title with exceptional strategic thinking and problem-solving skills</div>
+                    </div>
+                    <div class="cls-highlight-badge">Achieved</div>
+                </div>
+                
+                <!-- New Card 2: Video Overview -->
+               <div class="cls-highlight-card cls-video-card cls-eighty" onclick="window.open('https://youtu.be/QeZF-rvCsR4?si=iGIdBD4jyneRk_6J', '_blank')">
+                <!-- YouTube video as background -->
+                <div class="youtube-background-container">
+                    <iframe 
+                        class="cls-video-background"
+                        src="https://www.youtube.com/embed/QeZF-rvCsR4?autoplay=1&mute=1&loop=1&playlist=QeZF-rvCsR4&controls=0&showinfo=0&rel=0&modestbranding=1"
+                        frameborder="0"
+                        allow="autoplay; encrypted-media"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                
+                <div class="cls-video-card-content">
+                    <!-- <div class="cls-highlight-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="cls-highlight-number">
+                        <i class="fas fa-play"></i>
+                    </div> -->
+                    <div class="cls-highlight-title">Overview</div>
+                    <div class="cls-highlight-description">Watch a comprehensive video overview of my achievements and projects</div>
+                </div>
+                <div class="cls-video-overlay">
+                    <i class="fas fa-play-circle"></i>
+                </div>
+                <div class="cls-highlight-badge">Watch Now</div>
+            </div>
+            </div>
+        </section>
+
 
                 <!-- Key Achievements Section -->
           <section class="cls-section">
@@ -1584,6 +2237,86 @@
 
         // Initialize the page
         document.addEventListener('DOMContentLoaded', function() {
+              // Carousel functionality
+            const slides = document.querySelectorAll('.cls-header-slide');
+            const dots = document.querySelectorAll('.cls-carousel-dot');
+            const prevBtn = document.querySelector('.cls-carousel-prev');
+            const nextBtn = document.querySelector('.cls-carousel-next');
+            
+            let currentSlide = 0;
+            let slideInterval;
+            const slideDuration = 4000; // 5 seconds
+            
+            // Function to show a specific slide
+            function showSlide(index) {
+                // Hide all slides
+                slides.forEach(slide => {
+                    slide.classList.remove('active');
+                });
+                
+                // Remove active class from all dots
+                dots.forEach(dot => {
+                    dot.classList.remove('active');
+                });
+                
+                // Show the selected slide
+                slides[index].classList.add('active');
+                dots[index].classList.add('active');
+                
+                currentSlide = index;
+            }
+            
+            // Function to show next slide
+            function nextSlide() {
+                let nextIndex = (currentSlide + 1) % slides.length;
+                showSlide(nextIndex);
+            }
+            
+            // Function to show previous slide
+            function prevSlide() {
+                let prevIndex = (currentSlide - 1 + slides.length) % slides.length;
+                showSlide(prevIndex);
+            }
+            
+            // Start automatic slideshow
+            function startSlideShow() {
+                slideInterval = setInterval(nextSlide, slideDuration);
+            }
+            
+            // Stop automatic slideshow
+            function stopSlideShow() {
+                clearInterval(slideInterval);
+            }
+            
+            // Event listeners for navigation
+            nextBtn.addEventListener('click', () => {
+                stopSlideShow();
+                nextSlide();
+                startSlideShow();
+            });
+            
+            prevBtn.addEventListener('click', () => {
+                stopSlideShow();
+                prevSlide();
+                startSlideShow();
+            });
+            
+            // Event listeners for dots
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    stopSlideShow();
+                    showSlide(index);
+                    startSlideShow();
+                });
+            });
+            
+            // Pause slideshow when hovering over carousel
+            const header = document.querySelector('.cls-header');
+            header.addEventListener('mouseenter', stopSlideShow);
+            header.addEventListener('mouseleave', startSlideShow);
+            
+            // Initialize the carousel
+            startSlideShow();
             initializeCoreDevelopment();
             initializeLiveIssues();
             initializeInnovation();
